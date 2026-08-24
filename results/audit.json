@@ -1,0 +1,26 @@
+{
+  "raw_rows": 607577,
+  "date_min": "2026-06-01",
+  "date_max": "2026-06-30",
+  "cancelled": 10019,
+  "diverted": 2363,
+  "missing_target": 12382,
+  "duplicate_rows": 0,
+  "model_rows": 595194,
+  "overall_delay_rate": 0.2571195274145909,
+  "train_rows": 454250,
+  "test_rows": 140944,
+  "train_delay_rate": 0.2679911942762796,
+  "test_delay_rate": 0.22208111022817573,
+  "best_model": "Random Forest",
+  "best_confusion_matrix": [
+    [
+      61322,
+      48321
+    ],
+    [
+      8059,
+      23242
+    ]
+  ]
+}
